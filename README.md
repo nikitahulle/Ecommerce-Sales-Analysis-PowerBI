@@ -17,9 +17,9 @@ An interactive dashboard is built to help business users explore data visually a
 - Track monthly and yearly sales trends  
 
 # Tools & Technologies  
-- **Power BI Desktop** 
-- **Microsoft Excel**  
-- **DAX (Data Analysis Expressions)**  
+- Power BI Desktop 
+- Microsoft Excel  
+- DAX (Data Analysis Expressions)  
 
 # Data Cleaning Performed  
 - Removed duplicate records  
@@ -33,14 +33,6 @@ An interactive dashboard is built to help business users explore data visually a
 - Maharashtra, Karnataka, and Delhi are top-performing states  
 - Returning customers contribute significantly to sales  
 - Women customers show higher purchase frequency  
-
-# Dashboard Preview  
-(Add dashboard screenshots here)  
-Example:  
-
-![Dashboard Preview](dashboard-image.png)
-
-> Tip: You can upload dashboard screenshots in the repo and put their link here.
 
 # Project Files  
 - 'Ecommerce_Sales_Analysis.pbix' – Power BI report  
